@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f8fc" />
+  <meta name="description" content="Folder Proyek — Kumpulan link penting untuk terhubung dengan kami via WhatsApp & Telegram." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Folder Proyek — Links" />
+  <meta property="og:description" content="Kumpulan link penting untuk terhubung dengan kami via WhatsApp & Telegram." />
+  <meta property="og:type" content="website" />
+
+  <title>Folder Proyek — Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============ RESET & VARIABEL ============ */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #f7f8fc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --line: #e8ecf3;
+      --accent: #6366f1;
+      --wa: #25d366;
+      --tg: #29a9eb;
+      --heart: #ec4899;
+      --mono: 'DM Mono', monospace;
+      --serif: 'Playfair Display', serif;
+      --sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    }
+
+    html, body { height: 100%; }
+
+    body {
+      font-family: var(--sans);
+      background:
+        radial-gradient(circle at 15% 10%, #eef2ff 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, #fdf2f8 0%, transparent 45%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px 20px 30px;
+      -webkit-font-smoothing: antialiased;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Noise overlay halus */
+    .noise {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.025;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* ============ CONTAINER ============ */
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 460px;
+      animation: fadeIn 0.6s ease both;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ============ PROFILE ============ */
+    .profile { text-align: center; margin-bottom: 28px; }
+
+    .avatar-wrap {
+      position: relative;
+      display: inline-block;
+      width: 96px;
+      height: 96px;
+      margin-bottom: 16px;
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      box-shadow: 0 10px 28px rgba(99, 102, 241, 0.25);
+      position: relative;
+      z-index: 1;
+      background: #fff;
+    }
+
+    .avatar-ring {
+      position: absolute;
+      inset: -3px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #6366f1, #ec4899);
+      z-index: 0;
+      animation: spin 8s linear infinite;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .avatar-fallback {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 30px;
+      letter-spacing: 1px;
+      border: 3px solid #fff;
+      box-shadow: 0 10px 28px rgba(99, 102, 241, 0.25);
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+    }
+
+    .name {
+      font-family: var(--serif);
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    .handle {
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--accent);
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+
+    .bio {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.6;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    /* ============ LINKS ============ */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .link-btn {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 15px 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text);
+      transition: all 0.22s ease;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .link-btn:hover {
+      transform: translateY(-2px);
+      border-color: #dbe3f0;
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+    }
+
+    .link-btn:active { transform: translateY(0) scale(0.99); }
+
+    .link-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .link-icon--wa { background: linear-gradient(135deg, #25d366, #128c7e); }
+    .link-icon--tg { background: linear-gradient(135deg, #29a9eb, #1c8ac9); }
+
+    .link-label {
+      font-family: var(--sans);
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text);
+      flex: 1;
+      text-align: left;
+    }
+
+    .link-arrow {
+      font-family: var(--mono);
+      font-size: 16px;
+      color: #cbd5e1;
+      transition: all 0.22s ease;
+    }
+
+    .link-btn:hover .link-arrow {
+      color: var(--accent);
+      transform: translateX(3px);
+    }
+
+    /* Ripple */
+    .link-btn .ripple {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(99, 102, 241, 0.18);
+      transform: scale(0);
+      animation: rippleAnim 0.6s ease-out;
+      pointer-events: none;
+    }
+
+    @keyframes rippleAnim {
+      to { transform: scale(2.6); opacity: 0; }
+    }
+
+    /* ============ SOCIALS ============ */
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .social-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #fff;
+      color: #64748b;
+      border: 1px solid var(--line);
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    .social-icon:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(15, 23, 42, 0.08);
+    }
+
+    .social-icon--wa:hover { color: var(--wa); border-color: #bbf7d0; }
+    .social-icon--tg:hover { color: var(--tg); border-color: #bae6fd; }
+
+    /* ============ FOOTER ============ */
+    .footer {
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    .heart { color: var(--heart); }
+
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .footer-link {
+      font-family: var(--sans);
+      font-size: 12px;
+      color: #94a3b8;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      padding: 2px 0;
+      transition: color 0.2s ease;
+    }
+
+    .footer-link:hover { color: var(--accent); }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 420px) {
+      body { padding: 28px 16px 24px; }
+      .name { font-size: 22px; }
+      .avatar-wrap { width: 80px; height: 80px; }
+      .avatar-fallback { font-size: 26px; }
+      .link-btn { padding: 13px 15px; }
+      .link-icon { width: 38px; height: 38px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <main class="container" id="main">
+    <!-- Profile -->
+    <section class="profile">
+      <div class="avatar-wrap">
+        <img class="avatar" src="https://ui-avatars.com/api/?name=FP&background=6366f1&color=fff&size=96&bold=true" alt="Folder Proyek profile" width="96" height="96" decoding="async" />
+        <div class="avatar-ring"></div>
+      </div>
+      <h1 class="name">Folder Proyek</h1>
+      <p class="handle">@linktes</p>
+      <p class="bio">Kumpulan link penting untuk terhubung dengan kami. Pilih platform favoritmu 👇</p>
+    </section>
+
+    <!-- Links -->
+    <nav class="links" aria-label="Profile links">
+      <!-- WhatsApp -->
+      <a href="https://web.whatsapp.com" class="link-btn" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon link-icon--wa">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/>
+          </svg>
+        </span>
+        <span class="link-label">WhatsApp</span>
+        <span class="link-arrow">→</span>
+      </a>
+
+      <!-- Telegram -->
+      <a href="http://t.me/tes" class="link-btn" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon link-icon--tg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+            <path d="M11.94 2A10 10 0 1 0 22 12 10 10 0 0 0 11.94 2zm4.9 6.75-1.64 7.75c-.12.55-.45.68-.91.42l-2.5-1.85-1.21 1.16c-.13.13-.25.25-.5.25l.18-2.55 4.65-4.2c.2-.18-.04-.28-.31-.1l-5.75 3.62-2.48-.77c-.54-.17-.55-.54.11-.8l9.68-3.73c.45-.16.84.11.68.8z"/>
+          </svg>
+        </span>
+        <span class="link-label">Telegram</span>
+        <span class="link-arrow">→</span>
+      </a>
+    </nav>
+
+    <!-- Social Icons -->
+    <div class="socials" aria-label="Social media links">
+      <a href="https://web.whatsapp.com" class="social-icon social-icon--wa" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+          <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/>
+        </svg>
+      </a>
+      <a href="http://t.me/tes" class="social-icon social-icon--tg" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+          <path d="M11.94 2A10 10 0 1 0 22 12 10 10 0 0 0 11.94 2zm4.9 6.75-1.64 7.75c-.12.55-.45.68-.91.42l-2.5-1.85-1.21 1.16c-.13.13-.25.25-.5.25l.18-2.55 4.65-4.2c.2-.18-.04-.28-.31-.1l-5.75 3.62-2.48-.77c-.54-.17-.55-.54.11-.8l9.68-3.73c.45-.16.84.11.68.8z"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>made with <span class="heart">♥</span> · Folder Proyek</span>
+    </footer>
+  </main>
+
+  <script>
+    // Animasi muncul bertahap
+    window.addEventListener('DOMContentLoaded', function () {
+      var links = document.querySelectorAll('.link-btn');
+      links.forEach(function (link, i) {
+        link.style.opacity = '0';
+        link.style.transform = 'translateY(12px)';
+        setTimeout(function () {
+          link.style.transition = 'opacity 0.5s ease, transform 0.5s cubic-bezier(0.4,0,0.2,1)';
+          link.style.opacity = '1';
+          link.style.transform = 'translateY(0)';
+        }, 250 + i * 130);
+      });
+
+      // Ripple effect
+      links.forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          var rect = this.getBoundingClientRect();
+          var size = Math.max(rect.width, rect.height);
+          var ripple = document.createElement('span');
+          ripple.className = 'ripple';
+          ripple.style.width = size + 'px';
+          ripple.style.height = size + 'px';
+          ripple.style.left = (e.clientX - rect.left - size / 2) + 'px';
+          ripple.style.top = (e.clientY - rect.top - size / 2) + 'px';
+          this.appendChild(ripple);
+          setTimeout(function () { ripple.remove(); }, 600);
+        });
+      });
+
+      // Social icons fade-in
+      document.querySelectorAll('.social-icon').forEach(function (icon, i) {
+        icon.style.opacity = '0';
+        icon.style.transform = 'translateY(8px)';
+        setTimeout(function () {
+          icon.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
+          icon.style.opacity = '1';
+          icon.style.transform = 'translateY(0)';
+        }, 600 + i * 80);
+      });
+    });
+  </script>
+</body>
+</html>
